@@ -23,7 +23,8 @@
     "react-dom": "^18",
     "react-toastify": "^10.0.5",
     "stripe": "^16.7.0",
-    "three": "^0.167.1"
+    "three": "^0.167.1",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@capacitor/cli": "^7.0.1",
